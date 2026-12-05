@@ -15,9 +15,14 @@ NewLand Games is a community-driven project developing advanced solutions for Mi
 
 ## Featured Projects
 
-- [**AdvancedInventory**](https://github.com/newlandpe/AdvancedInventory) — Customize inventory separation based on game modes and enjoy improved gameplay experiences.
-- [**XAuth**](https://github.com/xauth-ecosystem/XAuth) — A simple, secure, and extensible authentication plugin for PocketMine-MP, modernized for 2FA integration; an active fork of [LuthMC's XAuth](https://github.com/LuthMC/XAuth).
-- [**BindingManager**](https://github.com/newlandpe/BindingManager) — A PocketMine-MP plugin that binds player accounts to Telegram, providing secure authentication, notifications, and an extensible API.
+- [**AdvancedInventory**](https://github.com/newlandpe/AdvancedInventory)  
+  Customize inventory separation based on game modes and enjoy improved gameplay experiences.
+
+- [**XAuth**](https://github.com/xauth-ecosystem/XAuth)  
+  A simple, secure, and extensible authentication plugin for PocketMine-MP, modernized for 2FA integration. This is an active fork of [LuthMC's XAuth](https://github.com/LuthMC/XAuth), adapted and improved for our network.
+
+- [**BindingManager**](https://github.com/newlandpe/BindingManager)  
+  A PocketMine-MP plugin that binds player accounts to Telegram, providing secure authentication, notification delivery, and an extensible API for integration with other plugins.
 
 ## Contact
 
