@@ -21,14 +21,14 @@ NewLand Games is a community-driven project developing advanced solutions for Mi
 - [**XAuth**](https://github.com/xauth-ecosystem/XAuth)  
   A modern, extensible authentication plugin for PocketMine-MP with two-factor authentication and advanced security features. An active fork of [LuthMC's XAuth](https://github.com/LuthMC/XAuth).
 
-- [**CaptchaLogin**](https://github.com/xauth-ecosystem/CaptchaLogin)  
+- [**CaptchaLogin**](https://github.com/newlandpe/CaptchaLogin)  
   Adds an extra layer of verification using CAPTCHA challenges to prevent automated attacks and enhance account security.
 
 - [**BindingManager**](https://github.com/newlandpe/BindingManager)  
   Binds player accounts to Telegram, providing secure authentication, notification delivery, and an extensible API for integration with other plugins.
 
 ### Identity Federation
-- [**XAuthConnect**](https://github.com/xauth-ecosystem/XAuthConnect)  
+- [**XAuthConnect**](https://github.com/newlandpe/XAuthConnect)  
   OAuth2 server with OpenID Connect implementation that runs directly on your game server. Enables server owners to connect custom platforms and services with player accounts through industry-standard authentication protocols.
 
 ### Gameplay
@@ -36,16 +36,16 @@ NewLand Games is a community-driven project developing advanced solutions for Mi
   Customize inventory separation based on game modes and enjoy improved gameplay experiences.
 
 ### Supporting Tools & Libraries
-- [**League OAuth2 Integration**](https://github.com/xauth-ecosystem/oauth2-xauthconnect)  
+- [**League OAuth2 Integration**](https://github.com/newlandpe/oauth2-xauthconnect)  
   Custom OAuth2 client library built on top of [thephpleague/oauth2-client](https://github.com/thephpleague/oauth2-client), designed specifically for integrating with XAuthConnect's OAuth2 server.
 
-- [**Demo Client**](https://github.com/xauth-ecosystem/xauthconnect-php-demo-client)  
+- [**Demo Client**](https://github.com/newlandpe/xauthconnect-php-demo-client)  
   Reference implementation showcasing how to integrate with XAuthConnect using the League library.
 
-- [**Discord Role Bot**](https://github.com/xauth-ecosystem/discord-xauth-integration)  
+- [**Discord Role Bot**](https://github.com/newlandpe/discord-xauth-integration)  
   JavaScript-based Discord bot for automatic role assignment based on linked Minecraft accounts.
 
-- [**NamelessMC Module**](https://github.com/xauth-ecosystem/namelessmc-xauthconnect-module)  
+- [**NamelessMC Module**](https://github.com/newlandpe/namelessmc-xauthconnect-module)  
   Forum integration module that adds "Sign in with XAuthConnect" functionality to NamelessMC websites.
 
 ## Contact
