@@ -50,4 +50,4 @@ NewLand Games is a community-driven project developing advanced solutions for Mi
 
 ## Contact
 
-We welcome contributions and suggestions from developers and server administrators! Explore our repositories, open an issue or pull request in the relevant repository, or email us at [hello@fyennyi.pp.ua](mailto:hello@fyennyi.pp.ua) for questions, feature requests, or support.
+We welcome contributions from developers and server administrators! Explore our repositories, open an issue or pull request in the relevant one, or email us at [hello@fyennyi.pp.ua](mailto:hello@fyennyi.pp.ua).
