@@ -18,7 +18,7 @@ NewLand Games is a community-driven project developing advanced solutions for Mi
 ## Core Projects
 
 ### Authentication & Security
-- [**XAuth**](https://github.com/newlandpe/XAuth)  
+- [**XAuth**](https://github.com/newlandpe/xauth-pmmp)
   A modern, extensible authentication plugin for PocketMine-MP with two-factor authentication and advanced security features. An active fork of [LuthMC's XAuth](https://github.com/LuthMC/XAuth).
 
 - [**CaptchaLogin**](https://github.com/newlandpe/CaptchaLogin)  
