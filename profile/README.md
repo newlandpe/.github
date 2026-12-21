@@ -8,10 +8,12 @@ NewLand Games is a community-driven project developing advanced solutions for Mi
 
 ## Our Work
 
-- Developing new features and mechanics for Minecraft: Bedrock Edition servers.
-- Enhancing player account safety through strong authentication and integrations.
-- Maintaining open-source plugins for gameplay, server management, and security.
-- Sharing knowledge and plugins to support server owners worldwide.
+- Developing gameplay plugins that add new mechanics to Minecraft: Bedrock Edition servers.
+- Protecting player accounts with centralized authentication, two-factor verification, and CAPTCHA challenges.
+- Connecting player accounts with external platforms such as Telegram, Discord, and NamelessMC.
+- Building `xauthd`, a standalone identity daemon with OAuth 2.0 and OpenID Connect support.
+- Providing APIs and libraries for developers to build upon.
+- Sharing open-source plugins and knowledge with server owners worldwide.
 
 ## Core Projects
 
