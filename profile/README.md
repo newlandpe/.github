@@ -13,16 +13,38 @@ NewLand Games is a community-driven project developing advanced solutions for Mi
 - Maintaining open-source plugins for gameplay, server management, and security.
 - Sharing knowledge and plugins to support server owners worldwide.
 
-## Featured Projects
+## Core Projects
 
+### Authentication & Security
+- [**XAuth**](https://github.com/xauth-ecosystem/XAuth)  
+  A modern, extensible authentication plugin for PocketMine-MP with two-factor authentication and advanced security features. An active fork of [LuthMC's XAuth](https://github.com/LuthMC/XAuth).
+
+- [**CaptchaLogin**](https://github.com/xauth-ecosystem/CaptchaLogin)  
+  Adds an extra layer of verification using CAPTCHA challenges to prevent automated attacks and enhance account security.
+
+- [**BindingManager**](https://github.com/newlandpe/BindingManager)  
+  Binds player accounts to Telegram, providing secure authentication, notification delivery, and an extensible API for integration with other plugins.
+
+### Identity Federation
+- [**XAuthConnect**](https://github.com/xauth-ecosystem/XAuthConnect)  
+  OAuth2 server with OpenID Connect implementation that runs directly on your game server. Enables server owners to connect custom platforms and services with player accounts through industry-standard authentication protocols.
+
+### Gameplay
 - [**AdvancedInventory**](https://github.com/newlandpe/AdvancedInventory)  
   Customize inventory separation based on game modes and enjoy improved gameplay experiences.
 
-- [**XAuth**](https://github.com/xauth-ecosystem/XAuth)  
-  A simple, secure, and extensible authentication plugin for PocketMine-MP, modernized for 2FA integration. This is an active fork of [LuthMC's XAuth](https://github.com/LuthMC/XAuth), adapted and improved for our network.
+### Supporting Tools & Libraries
+- [**League OAuth2 Integration**](https://github.com/xauth-ecosystem/oauth2-xauthconnect)  
+  Custom OAuth2 client library built on top of [thephpleague/oauth2-client](https://github.com/thephpleague/oauth2-client), designed specifically for integrating with XAuthConnect's OAuth2 server.
 
-- [**BindingManager**](https://github.com/newlandpe/BindingManager)  
-  A PocketMine-MP plugin that binds player accounts to Telegram, providing secure authentication, notification delivery, and an extensible API for integration with other plugins.
+- [**Demo Client**](https://github.com/xauth-ecosystem/xauthconnect-php-demo-client)  
+  Reference implementation showcasing how to integrate with XAuthConnect using the League library.
+
+- [**Discord Role Bot**](https://github.com/xauth-ecosystem/discord-xauth-integration)  
+  JavaScript-based Discord bot for automatic role assignment based on linked Minecraft accounts.
+
+- [**NamelessMC Module**](https://github.com/xauth-ecosystem/namelessmc-xauthconnect-module)  
+  Forum integration module that adds "Sign in with XAuthConnect" functionality to NamelessMC websites.
 
 ## Contact
 
